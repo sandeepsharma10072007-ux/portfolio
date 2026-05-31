@@ -1,2 +1,2 @@
 # portfolio
-gjgjgfjhkjhbujmmmtgeirjjjjjjjjjjjjjjjjjjjjjjjjjjjj
+Developed a responsive personal portfolio website to showcase professional skills, projects, certifications, achievements, and contact information. The website provides an interactive user experience with modern UI design, smooth navigation, and mobile-friendly layouts.Built a fully responsive personal portfolio website using HTML, CSS, JavaScript, and Bootstrap. Implemented a modern dark-themed user interface, interactive navigation, project showcase section, certification display, and contact form integration. Optimized the website for performance, accessibility, and mobile responsiveness.
